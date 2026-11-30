@@ -184,7 +184,7 @@ section.tight { padding: 2rem 0; }
 
 /* ---------- Footer ---------- */
 .site-footer { background: #141a21; color: var(--galvanized); padding: 2.5rem 0 2rem; font-size: 0.95rem; }
-.site-footer .foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 2rem; }
+.site-footer .foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 2rem; }
 .site-footer .brand-name { color: #fff; }
 .site-footer .brand-name .gd { color: var(--galvanized); }
 .site-footer h4 {
